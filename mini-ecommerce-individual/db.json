@@ -1,0 +1,28 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Mouse Gamer RGB",
+      "descricao": "Mouse com sensor de alta precisão, iluminação RGB e design ergonômico.",
+      "preco": 129.9,
+      "imagem": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=800",
+      "estoque": 10
+    },
+    {
+      "id": "2",
+      "nome": "Teclado Mecânico",
+      "descricao": "Teclado mecânico compacto com switches rápidos e iluminação personalizável.",
+      "preco": 249.9,
+      "imagem": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800",
+      "estoque": 7
+    },
+    {
+      "id": "3",
+      "nome": "Headset Gamer",
+      "descricao": "Headset com som estéreo, microfone ajustável e almofadas confortáveis.",
+      "preco": 189.9,
+      "imagem": "https://images.unsplash.com/photo-1599669454699-248893623440?w=800",
+      "estoque": 5
+    }
+  ]
+}
